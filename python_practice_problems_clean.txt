@@ -1,0 +1,392 @@
+PYTHON PRACTICE PROBLEMS
+Based on the eight PROG1926 slide presentations
+============================================================
+
+TOPICS COVERED
+- Variables and Operations
+- Decisions
+- Loops / Iteration
+- Functions
+- Exceptions
+- Lists
+- String Manipulation
+- File Input/Output
+
+
+GENERAL PRACTICE GUIDELINES
+- Try to write the programs yourself without looking up solutions.
+- Use functions when the problem asks for them.
+- Avoid global variables unless explicitly requested.
+- Include input validation where appropriate.
+- Focus on getting the program logic right before worrying about appearance.
+
+
+============================================================
+LEVEL 1 - FOUNDATIONAL PRACTICE
+============================================================
+
+
+PROBLEM 1: SHOPPING CART CALCULATOR
+Difficulty: Beginner
+
+Write a program that calculates the total cost of a customer's shopping cart.
+
+Requirements:
+1. Ask the user how many items they are purchasing.
+2. Ask for the price of each item.
+3. Store all prices in a list.
+4. Calculate the subtotal.
+5. Apply 13% HST.
+6. If the subtotal is over $100, apply a 10% discount before calculating tax.
+7. Display the following:
+   - Subtotal
+   - Discount amount
+   - Tax amount
+   - Final total
+
+Additional requirements:
+- Create a function called calculate_total() that accepts the subtotal and returns the final amount.
+- Use a loop to collect item prices.
+- Handle invalid numerical input using exceptions.
+
+Concepts: Variables, arithmetic, lists, loops, decisions, functions, exceptions, and output formatting.
+
+
+------------------------------------------------------------
+
+PROBLEM 2: USERNAME VALIDATOR
+Difficulty: Beginner
+
+Write a program that checks whether a username meets certain requirements.
+
+Requirements:
+1. Ask the user to enter a username.
+2. Remove any whitespace at the beginning or end.
+3. Convert the username to lowercase.
+4. Check that:
+   - It contains between 5 and 15 characters.
+   - It does not contain any spaces.
+   - It starts with a letter.
+   - It contains at least one number.
+5. Display whether the username is valid.
+6. If invalid, explain which requirements were not met.
+
+Additional requirements:
+- Create a function called validate_username() that accepts a username and returns a Boolean.
+- Allow the user to keep trying until they enter a valid username.
+
+Concepts: Strings, indexing, strip(), lower(), loops, Boolean expressions, and functions.
+
+
+------------------------------------------------------------
+
+PROBLEM 3: NUMBER ANALYSIS
+Difficulty: Beginner
+
+Write a program that asks the user to enter five whole numbers.
+
+Requirements:
+1. Store all five numbers in a list.
+2. Display the entire list.
+3. Calculate and display:
+   - The largest number.
+   - The smallest number.
+   - The sum.
+   - The average.
+4. Count how many numbers are even.
+5. Determine whether the number 0 exists in the list.
+6. Display the index of the first occurrence of 0, or display "No 0 exists".
+
+Additional requirements:
+- Use loops to perform the calculations.
+- Do not use max() or min() for this exercise.
+
+Concepts: Variables, operators, lists, indexing, for loops, and if statements.
+
+
+============================================================
+LEVEL 2 - INTERMEDIATE PRACTICE
+============================================================
+
+
+PROBLEM 4: STUDENT GRADE MANAGER
+Difficulty: Intermediate
+
+Write a program that manages student names and grades.
+
+Requirements:
+1. Create an empty 2D list to store student information.
+2. Display a menu with the following options:
+   - Add a student.
+   - Display all students.
+   - Search for a student.
+   - Calculate the class average.
+   - Display the highest grade.
+   - Exit.
+3. When adding a student:
+   - Ask for their name.
+   - Ask for their grade (0-100).
+   - Store both values in the 2D list.
+4. When displaying students, use nested loops to display their information.
+5. When searching, ask for a student's name and display their grade if found.
+6. Calculate the class average using a loop.
+7. Display the student with the highest grade.
+
+Additional requirements:
+- Use separate functions for each menu operation.
+- Make sure the program does not crash if the user enters an invalid menu option.
+- Do not allow grades outside the range of 0-100.
+- Continue displaying the menu until the user chooses to exit.
+
+Concepts: 2D lists, nested loops, functions, parameters, return values, decisions, and exceptions.
+
+
+------------------------------------------------------------
+
+PROBLEM 5: RANDOM NUMBER GUESSING GAME
+Difficulty: Intermediate
+
+Write a number guessing game.
+
+Requirements:
+1. Generate a random number between 1 and 100.
+2. Ask the user to guess the number.
+3. If their guess is too high, display "Too high!"
+4. If their guess is too low, display "Too low!"
+5. If they guess correctly, display a congratulatory message.
+6. Keep track of how many guesses they made.
+7. Allow the user to play again.
+
+Additional requirements:
+- Create a function called play_game() that handles one round.
+- Create a function called get_guess() that gets and validates the user's guess.
+- Reject guesses that are not whole numbers or are outside the range of 1-100.
+- Keep track of previous scores in a list.
+- Display the user's best score after each round.
+
+Concepts: Random numbers, while loops, functions, return values, lists, decisions, and exceptions.
+
+
+------------------------------------------------------------
+
+PROBLEM 6: TEXT FILE WORD ANALYZER
+Difficulty: Intermediate
+
+Create a program that reads a text file and analyzes its contents.
+
+First, create a text file called paragraph.txt containing a few sentences.
+
+Your program should:
+1. Open the file in read mode.
+2. Read its contents.
+3. Remove unnecessary whitespace.
+4. Count how many words are in the file.
+5. Count how many times a particular word appears.
+6. Display all words in alphabetical order.
+7. Display the longest word.
+8. Save the analysis results into a new file called analysis.txt.
+
+Additional requirements:
+- Ask the user which word they want to search for.
+- Make the search case-insensitive.
+- Handle the situation where the file does not exist.
+- Use separate functions for reading the file and analyzing the contents.
+- Make sure the file is closed when you are finished.
+
+Concepts: File input/output, strings, strip(), lower(), split(), lists, loops, functions, and exceptions.
+
+
+============================================================
+LEVEL 3 - CHALLENGING PRACTICE
+============================================================
+
+
+PROBLEM 7: BANK ACCOUNT SIMULATOR
+Difficulty: Advanced
+
+Create a program that simulates a basic bank account.
+
+The account should start with a balance of $500.
+
+Display a menu with these options:
+1. Deposit money.
+2. Withdraw money.
+3. Display balance.
+4. Display transaction history.
+5. Exit.
+
+Requirements:
+
+DEPOSITS
+- Ask the user how much they want to deposit.
+- The amount must be greater than zero.
+- Update the account balance.
+- Record the transaction in a list.
+
+WITHDRAWALS
+- Ask the user how much they want to withdraw.
+- The amount must be greater than zero.
+- The withdrawal cannot exceed the available balance.
+- Update the balance.
+- Record the transaction.
+
+TRANSACTION HISTORY
+- Display every transaction.
+- Include whether it was a deposit or withdrawal.
+- Include the transaction amount.
+
+Additional requirements:
+- Use separate functions for deposits, withdrawals, and displaying the balance.
+- Pass the current balance into functions and return the updated balance.
+- Use a list to store transaction history.
+- Handle invalid input using try/except.
+- Raise a ValueError when a deposit or withdrawal amount is invalid.
+- Use a finally block to display a message after processing a transaction.
+
+Concepts: Functions, parameters, return values, local variables, lists, loops, exceptions, decisions, and formatting.
+
+
+------------------------------------------------------------
+
+PROBLEM 8: EMPLOYEE TIMESHEET SYSTEM
+Difficulty: Advanced
+
+Create a program that manages employee work hours.
+
+Each employee should have:
+- Employee ID
+- Employee name
+- Hours worked
+- Hourly wage
+
+Store employee information in a 2D list.
+
+Your program should display a menu:
+1. Add employee.
+2. Display all employees.
+3. Search for an employee by ID.
+4. Calculate an employee's pay.
+5. Display employees earning above a specified amount.
+6. Save employee information to a file.
+7. Load employee information from a file.
+8. Exit.
+
+Requirements:
+
+ADDING EMPLOYEES
+- Ask for all four pieces of information.
+- Employee IDs must be unique.
+- Hours worked and hourly wage must be positive numbers.
+
+SEARCHING
+- Ask for an employee ID.
+- Display their information if found.
+- Otherwise, display an appropriate message.
+
+CALCULATING PAY
+- Calculate regular pay for up to 40 hours.
+- Any hours above 40 are paid at 1.5 times the hourly wage.
+- Display the employee's total pay.
+
+FILE HANDLING
+- Save employee records to employees.txt.
+- Each employee should be stored on a separate line.
+- Separate information using commas.
+- Allow the user to load previously saved employee records.
+- Use string splitting to separate the information when reading the file.
+
+Additional requirements:
+- Use functions for each menu operation.
+- Use try/except to handle invalid numerical input.
+- Prevent duplicate employee IDs.
+- Use loops to process employee records.
+- Make sure the file is closed after reading or writing.
+
+Concepts: 2D lists, string manipulation, file input/output, functions, exceptions, loops, decisions, and variables.
+
+
+============================================================
+BONUS - COMPREHENSIVE FINAL CHALLENGE
+============================================================
+
+
+PROBLEM 9: INVENTORY MANAGEMENT SYSTEM
+Difficulty: Very Challenging
+
+Imagine you are creating an inventory management program for a small retail store.
+
+Each product should contain:
+- Product ID
+- Product name
+- Quantity in stock
+- Price per item
+
+Store all product information in a 2D list.
+
+Your program should have the following menu:
+1. Add a product.
+2. Display all products.
+3. Search for a product.
+4. Update product quantity.
+5. Remove a product.
+6. Calculate total inventory value.
+7. Display low-stock products.
+8. Save inventory to a file.
+9. Load inventory from a file.
+10. Exit.
+
+Requirements:
+- Product IDs must be unique.
+- Product quantities cannot be negative.
+- Product prices must be greater than zero.
+- When updating stock, allow the user to add or remove quantities.
+- Display products with fewer than 5 items in stock.
+- Calculate the total inventory value using the quantity and price of every product.
+- Save the inventory to a text file using comma-separated values.
+- Load the inventory from the text file when the program starts.
+- Handle missing files and invalid input.
+- Use functions to organize the program.
+- Use appropriate exception handling.
+- Make sure changes to inventory are saved before exiting.
+
+Extra challenge:
+- Use the os and os.path modules to check whether the inventory file exists before attempting to read it.
+
+Concepts: All eight presentations.
+
+
+============================================================
+RECOMMENDED PRACTICE ORDER
+============================================================
+
+1. Problem 1 - Combining basic concepts
+2. Problem 2 - String manipulation and validation
+3. Problem 3 - List manipulation and loops
+4. Problem 4 - Functions and 2D lists
+5. Problem 5 - Loops, random numbers, and exceptions
+6. Problem 6 - File input/output and strings
+7. Problem 7 - Functions, scope, and exceptions
+8. Problem 8 - Combining multiple concepts
+9. Problem 9 - Comprehensive programming
+
+
+FINAL STUDY REMINDERS
+============================================================
+
+LISTS
+Practise reference types, copying lists, and nested lists. Understand how passing a list into a function differs from passing an integer.
+
+STRINGS
+Practise split(), strip(), lower(), upper(), find(), and slicing.
+
+FILES
+Practise readline(), readlines(), write(), and the different file modes.
+
+EXCEPTIONS
+Catch the errors you expect and think about which exceptions are appropriate.
+
+FUNCTIONS
+Practise passing information into functions and returning updated values rather than relying on global variables.
+
+SUGGESTED APPROACH
+Start with Problem 1, and do not move on until you can complete it without looking at examples.
